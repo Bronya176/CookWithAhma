@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ahma.CulinaryAdventurePage"
+             Title="Culinary Adventure"
+             BackgroundColor="MistyRose">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="Culinary Adventure!"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="DarkRed" />
+
+            <Label Text="Discover flavors from around the world. Tap a cuisine to explore its signature dishes!"
+                   FontSize="16"
+                   TextColor="DarkSlateGray"
+                   HorizontalTextAlignment="Center" />
+
+            <!-- Example Cuisines -->
+            <Button Text="Japanese"
+                    BackgroundColor="OrangeRed"
+                    Clicked="OnCuisineClicked"/>
+            <Button Text="Mexican"
+                    BackgroundColor="ForestGreen"
+                    Clicked="OnCuisineClicked"/>
+            <Button Text="Korean"
+                    BackgroundColor="CornflowerBlue"
+                    Clicked="OnCuisineClicked"/>
+            <Button Text="Italian"
+                    BackgroundColor="Purple"
+                    Clicked="OnCuisineClicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

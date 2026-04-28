@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ahma.ActivitiesPage"
+             Title="Fun Cooking Activities"
+             BackgroundColor="Beige">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Label Text="Choose a Fun Cooking Activity!"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="DarkSlateGray"/>
+
+        <!-- Our 4 activities -->
+        <Button Text="Ingredient Hunt" 
+                Clicked="OnIngredientHuntClicked"
+                BackgroundColor="Orange"
+                TextColor="White"
+                FontSize="18"
+                Padding="12"/>
+
+        <Button Text="Recipe Puzzle"
+                Clicked="OnRecipePuzzleClicked"
+                BackgroundColor="HotPink"
+                TextColor="White"
+                FontSize="18"
+                Padding="12"/>
+
+        <Button Text="Flavor Match"
+                Clicked="OnFlavorMatchClicked"
+                BackgroundColor="RoyalBlue"
+                TextColor="White"
+                FontSize="18"
+                Padding="12"/>
+        
+        <Button Text="Culinary Adventure"
+                Clicked="OnCulinaryAdventureClicked"
+                BackgroundColor="Magenta"
+                TextColor="White"
+                FontSize="18"
+                Padding="12"/>
+
+    </VerticalStackLayout>
+</ContentPage>

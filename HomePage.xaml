@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ahma.HomePage"
+             Title="Home">
+    <VerticalStackLayout Padding="20">
+
+        <Label Text="Welcome to Cook with Ahma!"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"/>
+
+        <Button Text="View Recipes"
+                Clicked="OnViewRecipesClicked"
+                BackgroundColor="Orange"
+                TextColor="White"
+                CornerRadius="10"
+                Margin="0,20,0,0"/>
+        
+        <Button Text="Fun Activities"
+                Clicked="OnFunActivitiesClicked"
+                BackgroundColor="MediumVioletRed"
+                TextColor="White"
+                CornerRadius="10"
+                Margin="0,10,0,0"/>
+
+        <!-- to make you feel you are cooking with ahma -->
+        <Image Source="grandma.jpg"
+               Aspect="AspectFit"
+               HeightRequest="200"
+               HorizontalOptions="Center"
+               Margin="0,10"/>        
+        
+    </VerticalStackLayout>
+</ContentPage>

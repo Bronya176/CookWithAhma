@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ahma.FlavorMatchPage"
+             Title="Flavor Match">
+
+    <VerticalStackLayout Padding="20">
+        <Label Text="Tap a dish, then tap a seasoning to match!" FontSize="18" Margin="0,10" />
+
+        <Label Text="Dishes" FontAttributes="Bold" />
+        <CollectionView x:Name="DishesCollectionView"
+                        ItemsSource="{Binding Dishes}"
+                        SelectionMode="Single"
+                        SelectionChanged="OnDishSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="10" BackgroundColor="#d9f8ff" Margin="0,5">
+                        <Label Text="{Binding DishName}" FontSize="16" />
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Label Text="Seasonings" FontAttributes="Bold" Margin="0,10,0,0"/>
+        <CollectionView x:Name="SeasoningsCollectionView"
+                        ItemsSource="{Binding Seasonings}"
+                        SelectionMode="Single"
+                        SelectionChanged="OnSeasoningSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="10" BackgroundColor="#fff6db" Margin="0,5">
+                        <Label Text="{Binding SeasoningName}" FontSize="16" />
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

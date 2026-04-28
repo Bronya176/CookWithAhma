@@ -1,0 +1,22 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ahma.MainPage"
+             Title="Cook with Ahma">
+    <VerticalStackLayout Padding="20">
+
+        <Label Text="Welcome to Cook with Ahma!" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center"/>
+
+        <!-- Email Entry -->
+        <Entry x:Name="EmailEntry" Placeholder="Email Address"/>
+
+        <!-- Password Entry -->
+        <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True"/>
+
+        <!-- Login Button -->
+        <Button Text="Login" Clicked="OnLoginClicked"/>
+
+        <!-- Sign Up Button -->
+        <Button Text="Sign Up" Clicked="OnSignUpClicked" BackgroundColor="LightGray"/>
+
+    </VerticalStackLayout>
+</ContentPage>
